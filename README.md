@@ -2,6 +2,7 @@
 
 **Juegos de trivia, ingenio y memoria para fanáticos de la NBA.**
 Sitio web estático: un solo archivo `index.html`, sin servidor ni base de datos.
+LINK DEL JUEGO: https://hoopdlee.netlify.app/
 
 ---
 
